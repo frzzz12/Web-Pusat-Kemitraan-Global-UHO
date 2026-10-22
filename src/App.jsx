@@ -1,0 +1,58 @@
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Layout from './components/Layout'
+import Home from './pages/Home'
+import About from './pages/About'
+import Academics from './pages/Academics'
+import Research from './pages/Research'
+import StudentLife from './pages/StudentLife'
+import Admission from './pages/Admission'
+import Contact from './pages/Contact'
+import NewsDetail from './pages/NewsDetail'
+import Partnership from './pages/Partnership'
+import International from './pages/International'
+import AcademicMobility from './pages/AcademicMobility'
+import Download from './pages/Download'
+import FAQ from './pages/FAQ'
+import CampusLife from './pages/info/CampusLife'
+import StudyProgram from './pages/info/StudyProgram'
+import StudentGuide from './pages/info/StudentGuide'
+import VisaImmigration from './pages/info/VisaImmigration'
+import CultureBIPA from './pages/info/CultureBIPA'
+import GlobalLounge from './pages/info/GlobalLounge'
+import Dormitory from './pages/info/Dormitory'
+import './index.css'
+
+function App() {
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="about" element={<About />} />
+          <Route path="academics" element={<Academics />} />
+          <Route path="research" element={<Research />} />
+          <Route path="student-life" element={<StudentLife />} />
+          <Route path="admission" element={<Admission />} />
+          <Route path="contact" element={<Contact />} />
+          <Route path="news/:id" element={<NewsDetail />} />
+          <Route path="partnership" element={<Partnership />} />
+          <Route path="partnership/international" element={<Partnership />} />
+          <Route path="partnership/national" element={<Partnership />} />
+          <Route path="international" element={<International />} />
+          <Route path="academic-mobility" element={<AcademicMobility />} />
+          <Route path="download" element={<Download />} />
+          <Route path="faq" element={<FAQ />} />
+          <Route path="information/campus-life" element={<CampusLife />} />
+          <Route path="information/study-program" element={<StudyProgram />} />
+          <Route path="information/student-guide" element={<StudentGuide />} />
+          <Route path="information/visa-immigration" element={<VisaImmigration />} />
+          <Route path="information/culture-bipa" element={<CultureBIPA />} />
+          <Route path="information/global-lounge" element={<GlobalLounge />} />
+          <Route path="information/dormitory" element={<Dormitory />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  )
+}
+
+export default App
