@@ -30,7 +30,7 @@ const footerLinks = {
 
 export default function Footer() {
   return (
-    <footer className="bg-[#FACC15] text-[#0F2460] pt-16 sm:pt-20">
+    <footer className="bg-[#FFCC15] text-[#0F2460] pt-16 sm:pt-20">
       {/* Main Footer Links */}
       <div className="container-xl pb-16 sm:pb-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-10">

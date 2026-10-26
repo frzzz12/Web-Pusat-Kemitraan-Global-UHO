@@ -81,7 +81,7 @@ export default function About() {
             <div className="lg:col-span-5">
               <div className="bg-[#F0F0ED] p-2 rounded">
                 <img
-                  src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=900&q=80"
+                  src="https://datasultra.com/wp-content/uploads/2024/11/IMG-20241106-WA0002-1068x941.jpg"
                   alt="Kampus Hijau Bumi Mokodompit UHO"
                   className="w-full h-80 sm:h-96 object-cover rounded"
                 />

@@ -86,7 +86,7 @@ export default function Navbar() {
               <span className="text-[#0F2460]/30">|</span>
               <a href="#" className="hover:text-[#0F2460] hover:underline transition-colors">Portal Dosen</a>
               <span className="text-[#0F2460]/30">|</span>
-              <a href="#" className="hover:text-[#0F2460] hover:underline transition-colors">SIAKAD</a>
+              <a href="https://siakadbeta.uho.ac.id/site/login" className="hover:text-[#0F2460] hover:underline transition-colors">SIAKAD</a>
             </div>
           </div>
         </div>
@@ -182,14 +182,7 @@ export default function Navbar() {
                   )}
                 </div>
               ))}
-              <button
-                className={`ml-1 p-2 rounded transition-colors flex-shrink-0 ${
-                  scrolled ? 'text-[#161618] hover:bg-[#F0F0ED] hover:text-[#1D4ED8]' : 'text-white/80 hover:bg-white/10 hover:text-white'
-                }`}
-                aria-label="Pencarian"
-              >
-                <Search size={15} />
-              </button>
+              
             </div>
 
             {/* Mobile Toggle */}
