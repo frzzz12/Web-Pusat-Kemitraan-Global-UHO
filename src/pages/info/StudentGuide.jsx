@@ -1,5 +1,6 @@
+import { Link } from 'react-router-dom'
 import PageBanner from '../../components/PageBanner'
-import { FileText, Home, CreditCard, Smartphone, Briefcase, Calendar } from 'lucide-react'
+import { FileText, Home, CreditCard, Smartphone, Briefcase, Calendar, ArrowRight } from 'lucide-react'
 
 const essentials = [
   {
@@ -152,6 +153,23 @@ export default function StudentGuide() {
               )
             })}
           </div>
+        </div>
+      </section>
+
+      <section className="section-sm bg-[#FFFFFF] border-t border-[#E4E4E0]">
+        <div className="container-xl flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="max-w-2xl">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#161618]">
+              Looking for a supervisor or research partner?
+            </h2>
+            <p className="text-base text-[#161618] mt-3 leading-relaxed">
+              Search UHO professors and associate professors by name, research theme or department,
+              then open their SINTA profile.
+            </p>
+          </div>
+          <Link to="/information/researcher-database" className="btn-primary whitespace-nowrap">
+            Open Researcher Database <ArrowRight size={15} />
+          </Link>
         </div>
       </section>
     </div>

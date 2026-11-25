@@ -1,6 +1,7 @@
 import PageBanner from '../components/PageBanner'
 import { ArrowRight, Globe2, GraduationCap, Users, Award, CheckCircle2, Calendar } from 'lucide-react'
 import { Link } from 'react-router-dom'
+import { internationalPrograms } from '../data/internationalPrograms'
 
 const programs = [
   {
@@ -75,6 +76,32 @@ export default function International() {
         subtitle="Discover academic opportunities for international students at Universitas Halu Oleo — degree programs, exchange mobility, and cultural immersion in Southeast Sulawesi."
         breadcrumbs={['International']}
       />
+
+      {/* Program rooms */}
+      <section className="section bg-[#FFFFFF]">
+        <div className="container-xl">
+          <div className="max-w-2xl mb-10">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#161618]">
+              UHO international programs
+            </h2>
+            <p className="text-base text-[#161618] mt-3 leading-relaxed">
+              Open a program to see what it covers, who can apply and how to join.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-8">
+            {internationalPrograms.map((p) => (
+              <div key={p.slug}>
+                <h3 className="text-lg font-bold text-[#161618]">
+                  <Link to={`/international/${p.slug}`} className="hover:text-[#1D4ED8] hover:underline">
+                    {p.name}
+                  </Link>
+                </h3>
+                <p className="text-base text-[#161618] mt-2 leading-relaxed">{p.tagline}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
 
       {/* Why Choose UHO */}
       <section className="section bg-[#F8F8F6]">

@@ -20,6 +20,10 @@ import VisaImmigration from './pages/info/VisaImmigration'
 import CultureBIPA from './pages/info/CultureBIPA'
 import GlobalLounge from './pages/info/GlobalLounge'
 import Dormitory from './pages/info/Dormitory'
+import HealthCare from './pages/info/HealthCare'
+import ResearcherDatabase from './pages/info/ResearcherDatabase'
+import ProgramDetail from './pages/ProgramDetail'
+import StaffMobility from './pages/StaffMobility'
 import './index.css'
 
 function App() {
@@ -39,7 +43,9 @@ function App() {
           <Route path="partnership/international" element={<Partnership />} />
           <Route path="partnership/national" element={<Partnership />} />
           <Route path="international" element={<International />} />
+          <Route path="international/:slug" element={<ProgramDetail />} />
           <Route path="academic-mobility" element={<AcademicMobility />} />
+          <Route path="academic-mobility/staff" element={<StaffMobility />} />
           <Route path="download" element={<Download />} />
           <Route path="faq" element={<FAQ />} />
           <Route path="information/campus-life" element={<CampusLife />} />
@@ -49,6 +55,8 @@ function App() {
           <Route path="information/culture-bipa" element={<CultureBIPA />} />
           <Route path="information/global-lounge" element={<GlobalLounge />} />
           <Route path="information/dormitory" element={<Dormitory />} />
+          <Route path="information/health-care" element={<HealthCare />} />
+          <Route path="information/researcher-database" element={<ResearcherDatabase />} />
         </Route>
       </Routes>
     </BrowserRouter>

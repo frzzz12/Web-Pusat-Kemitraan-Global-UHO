@@ -1,12 +1,27 @@
 import { useState, useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
-import { Menu, X, ChevronDown, Search, Phone, Mail, MapPin } from 'lucide-react'
+import { Menu, X, ChevronDown, Phone, Mail, MapPin } from 'lucide-react'
+import { internationalPrograms } from '../data/internationalPrograms'
 
 const navItems = [
   { label: 'Home', path: '/' },
   { label: 'About Us', path: '/about' },
-  { label: 'International Program', path: '/international' },
-  { label: 'Academic Mobility', path: '/academic-mobility' },
+  {
+    label: 'International Program',
+    path: '/international',
+    children: [
+      { label: 'All Programs', path: '/international' },
+      ...internationalPrograms.map((p) => ({ label: p.name, path: `/international/${p.slug}` })),
+    ]
+  },
+  {
+    label: 'Academic Mobility',
+    path: '/academic-mobility',
+    children: [
+      { label: 'Student Mobility', path: '/academic-mobility' },
+      { label: 'Staff Mobility', path: '/academic-mobility/staff' },
+    ]
+  },
   {
     label: 'Partnership',
     path: '/partnership',
@@ -20,8 +35,10 @@ const navItems = [
     path: '/information',
     children: [
       { label: 'Campus Life', path: '/information/campus-life' },
+      { label: 'Health Care', path: '/information/health-care' },
       { label: 'Study Program', path: '/information/study-program' },
       { label: 'Student Guide', path: '/information/student-guide' },
+      { label: 'Researcher Database', path: '/information/researcher-database' },
       { label: 'Visa & Immigration', path: '/information/visa-immigration' },
       { label: 'Culture (BIPA)', path: '/information/culture-bipa' },
       { label: 'Global Lounge Destination', path: '/information/global-lounge' },

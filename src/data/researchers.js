@@ -1,0 +1,111 @@
+// SAMPLE DATA. Replace with the official list of UHO professors and associate professors.
+// When a researcher's SINTA author ID is known, put it in `sintaId` and the profile link
+// will point straight to the SINTA profile. Without an ID the link opens a SINTA author search.
+
+export const researchers = [
+  {
+    id: 1,
+    name: 'Prof. Dr. Ir. Hasniati Rahim, M.Sc.',
+    rank: 'Professor',
+    faculty: 'Fisheries and Marine Science',
+    department: 'Marine Science',
+    themes: ['Coral reef ecology', 'Marine biodiversity', 'Coastal management'],
+    summary: 'Studies coral reef condition and recovery in the Wakatobi and Kendari Bay area, and advises local government on marine protected area management.',
+    sintaId: null,
+  },
+  {
+    id: 2,
+    name: 'Prof. Dr. Ir. Arman Syafruddin, M.T.',
+    rank: 'Professor',
+    faculty: 'Engineering',
+    department: 'Mining Engineering',
+    themes: ['Nickel processing', 'Mine reclamation', 'Environmental monitoring'],
+    summary: 'Works on nickel laterite processing and post-mining land reclamation in Southeast Sulawesi, with field projects at active mining sites.',
+    sintaId: null,
+  },
+  {
+    id: 3,
+    name: 'Dr. Ir. Wa Ode Sitti Nurjana, M.P.',
+    rank: 'Associate Professor',
+    faculty: 'Agriculture',
+    department: 'Agrotechnology',
+    themes: ['Sago', 'Tropical food crops', 'Post-harvest technology'],
+    summary: 'Researches sago as a local staple, from cultivation to post-harvest handling and product development with village processors.',
+    sintaId: null,
+  },
+  {
+    id: 4,
+    name: 'Prof. Dr. La Ode Muhammad Aslan, S.Hut., M.Si.',
+    rank: 'Professor',
+    faculty: 'Forestry and Environmental Science',
+    department: 'Forestry',
+    themes: ['Mangrove carbon', 'Forest conservation', 'Climate change'],
+    summary: 'Measures carbon stock in mangrove and lowland forest, and supports community-based forest management in Southeast Sulawesi.',
+    sintaId: null,
+  },
+  {
+    id: 5,
+    name: 'Dr. Sri Wahyuni Basri, S.Pd., M.Pd.',
+    rank: 'Associate Professor',
+    faculty: 'Teacher Training and Education',
+    department: 'English Education',
+    themes: ['Language teaching', 'Teacher education', 'Curriculum'],
+    summary: 'Focuses on English language teaching and teacher training, and coordinates student teacher practicum with partner schools.',
+    sintaId: null,
+  },
+  {
+    id: 6,
+    name: 'Prof. Dr. Andi Mappiasse, S.E., M.Si.',
+    rank: 'Professor',
+    faculty: 'Economics and Business',
+    department: 'Development Economics',
+    themes: ['Regional economics', 'Small enterprise', 'Blue economy'],
+    summary: 'Analyses regional economic growth, coastal small enterprises and the blue economy in eastern Indonesia.',
+    sintaId: null,
+  },
+  {
+    id: 7,
+    name: 'Dr. dr. Nurhayati Latief, M.Kes.',
+    rank: 'Associate Professor',
+    faculty: 'Public Health',
+    department: 'Epidemiology',
+    themes: ['Stunting', 'Maternal and child health', 'Community health'],
+    summary: 'Studies stunting and maternal and child health in coastal and island communities, in cooperation with the provincial health office.',
+    sintaId: null,
+  },
+  {
+    id: 8,
+    name: 'Prof. Dr. Ir. Muh. Ridwan Tamrin, M.Si.',
+    rank: 'Professor',
+    faculty: 'Animal Husbandry',
+    department: 'Animal Science',
+    themes: ['Bali cattle', 'Animal nutrition', 'Livestock genetics'],
+    summary: 'Works on Bali cattle breeding and feed use of local agricultural by-products for smallholder farms.',
+    sintaId: null,
+  },
+  {
+    id: 9,
+    name: 'Dr. Drs. La Ode Abdul Rahman, M.Hum.',
+    rank: 'Associate Professor',
+    faculty: 'Humanities',
+    department: 'Indonesian Language and Literature',
+    themes: ['Buton culture', 'Austronesian languages', 'Manuscript digitisation'],
+    summary: 'Documents Buton manuscripts and local languages, and teaches Indonesian for foreign speakers (BIPA).',
+    sintaId: null,
+  },
+  {
+    id: 10,
+    name: 'Prof. Dr. Rahmat Hidayat, S.Si., M.Si.',
+    rank: 'Professor',
+    faculty: 'Mathematics and Natural Sciences',
+    department: 'Chemistry',
+    themes: ['Natural products', 'Marine biotechnology', 'Functional food'],
+    summary: 'Isolates bioactive compounds from marine organisms and local plants for functional food and health applications.',
+    sintaId: null,
+  },
+]
+
+export const sintaUrl = (researcher) =>
+  researcher.sintaId
+    ? `https://sinta.kemdiktisaintek.go.id/authors/profile/${researcher.sintaId}`
+    : `https://sinta.kemdiktisaintek.go.id/authors?q=${encodeURIComponent(researcher.name)}`

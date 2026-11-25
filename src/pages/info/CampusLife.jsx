@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import PageBanner from '../../components/PageBanner'
 import { Home, Utensils, Wifi, Library, Heart, MapPin } from 'lucide-react'
 
@@ -129,6 +130,14 @@ export default function CampusLife() {
                   <p className="text-sm text-[#545458] leading-relaxed">
                     {fac.desc}
                   </p>
+                  {fac.title === 'Health Center' && (
+                    <Link
+                      to="/information/health-care"
+                      className="inline-block text-sm font-semibold text-[#1D4ED8] hover:underline mt-3"
+                    >
+                      Open the Health Care guide
+                    </Link>
+                  )}
                 </div>
               )
             })}
