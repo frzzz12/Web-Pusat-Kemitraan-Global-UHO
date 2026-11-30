@@ -57,6 +57,7 @@ function App() {
           <Route path="information/dormitory" element={<Dormitory />} />
           <Route path="information/health-care" element={<HealthCare />} />
           <Route path="information/researcher-database" element={<ResearcherDatabase />} />
+          <Route path="information/researcher-database/:id" element={<ResearcherDatabase />} />
         </Route>
       </Routes>
     </BrowserRouter>
