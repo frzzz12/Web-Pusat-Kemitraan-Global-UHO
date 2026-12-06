@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { LanguageProvider } from './context/LanguageContext'
 import Layout from './components/Layout'
 import Home from './pages/Home'
 import About from './pages/About'
@@ -28,39 +29,41 @@ import './index.css'
 
 function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Layout />}>
-          <Route index element={<Home />} />
-          <Route path="about" element={<About />} />
-          <Route path="academics" element={<Academics />} />
-          <Route path="research" element={<Research />} />
-          <Route path="student-life" element={<StudentLife />} />
-          <Route path="admission" element={<Admission />} />
-          <Route path="contact" element={<Contact />} />
-          <Route path="news/:id" element={<NewsDetail />} />
-          <Route path="partnership" element={<Partnership />} />
-          <Route path="partnership/international" element={<Partnership />} />
-          <Route path="partnership/national" element={<Partnership />} />
-          <Route path="international" element={<International />} />
-          <Route path="international/:slug" element={<ProgramDetail />} />
-          <Route path="academic-mobility" element={<AcademicMobility />} />
-          <Route path="academic-mobility/staff" element={<StaffMobility />} />
-          <Route path="download" element={<Download />} />
-          <Route path="faq" element={<FAQ />} />
-          <Route path="information/campus-life" element={<CampusLife />} />
-          <Route path="information/study-program" element={<StudyProgram />} />
-          <Route path="information/student-guide" element={<StudentGuide />} />
-          <Route path="information/visa-immigration" element={<VisaImmigration />} />
-          <Route path="information/culture-bipa" element={<CultureBIPA />} />
-          <Route path="information/global-lounge" element={<GlobalLounge />} />
-          <Route path="information/dormitory" element={<Dormitory />} />
-          <Route path="information/health-care" element={<HealthCare />} />
-          <Route path="information/researcher-database" element={<ResearcherDatabase />} />
-          <Route path="information/researcher-database/:id" element={<ResearcherDatabase />} />
-        </Route>
-      </Routes>
-    </BrowserRouter>
+    <LanguageProvider>
+      <BrowserRouter>
+        <Routes>
+          <Route path="/" element={<Layout />}>
+            <Route index element={<Home />} />
+            <Route path="about" element={<About />} />
+            <Route path="academics" element={<Academics />} />
+            <Route path="research" element={<Research />} />
+            <Route path="student-life" element={<StudentLife />} />
+            <Route path="admission" element={<Admission />} />
+            <Route path="contact" element={<Contact />} />
+            <Route path="news/:id" element={<NewsDetail />} />
+            <Route path="partnership" element={<Partnership />} />
+            <Route path="partnership/international" element={<Partnership />} />
+            <Route path="partnership/national" element={<Partnership />} />
+            <Route path="international" element={<International />} />
+            <Route path="international/:slug" element={<ProgramDetail />} />
+            <Route path="academic-mobility" element={<AcademicMobility />} />
+            <Route path="academic-mobility/staff" element={<StaffMobility />} />
+            <Route path="download" element={<Download />} />
+            <Route path="faq" element={<FAQ />} />
+            <Route path="information/campus-life" element={<CampusLife />} />
+            <Route path="information/study-program" element={<StudyProgram />} />
+            <Route path="information/student-guide" element={<StudentGuide />} />
+            <Route path="information/visa-immigration" element={<VisaImmigration />} />
+            <Route path="information/culture-bipa" element={<CultureBIPA />} />
+            <Route path="information/global-lounge" element={<GlobalLounge />} />
+            <Route path="information/dormitory" element={<Dormitory />} />
+            <Route path="information/health-care" element={<HealthCare />} />
+            <Route path="information/researcher-database" element={<ResearcherDatabase />} />
+            <Route path="information/researcher-database/:id" element={<ResearcherDatabase />} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </LanguageProvider>
   )
 }
 
