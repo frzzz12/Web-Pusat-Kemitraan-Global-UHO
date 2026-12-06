@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, ChevronLeft, ChevronRight, Calendar, MapPin, CheckCircle2, ChevronDown, ChevronUp, ExternalLink, BarChart3, X } from 'lucide-react'
+import { ArrowRight, ChevronLeft, ChevronRight, ChevronDown, ExternalLink, BarChart3, X } from 'lucide-react'
 import NewsCard, { newsData } from '../components/NewsCard'
 import { initialInternational, initialNational } from '../data/partnerships'
 
@@ -600,11 +600,45 @@ export default function Home() {
             </Link>
           </div>
 
-          {/* Editorial Grid: 1 Featured Lead + 2 Side Articles */}
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            <div className="lg:col-span-2">
+          {/* Editorial Grid: 1 Featured Lead + YouTube Video Left | 2 Side Articles Right */}
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+            <div className="lg:col-span-2 flex flex-col gap-6">
               <NewsCard news={newsData[0]} featured />
+
+              {/* YouTube Video Frame */}
+              <div className="bg-white border border-[#E4E4E0] overflow-hidden">
+                <div className="relative w-full aspect-video bg-[#0F2460]">
+                  <iframe
+                    src="https://www.youtube.com/embed/nahZLFvnoAY?rel=0"
+                    title="Video Universitas Halu Oleo"
+                    className="absolute inset-0 w-full h-full border-0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerPolicy="strict-origin-when-cross-origin"
+                    allowFullScreen
+                    loading="lazy"
+                  />
+                </div>
+                <div className="px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                  <div>
+                    <h3 className="text-base font-bold text-[#161618] leading-snug">
+                      Dokumentasi Video Universitas Halu Oleo
+                    </h3>
+                    <p className="text-xs text-[#545458] mt-0.5">
+                      Sorotan kegiatan akademik, inovasi riset, dan kemitraan kampus
+                    </p>
+                  </div>
+                  <a
+                    href="https://youtu.be/nahZLFvnoAY?si=300w_7Lp0TuHD3Wc"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1D4ED8] hover:underline flex-shrink-0"
+                  >
+                    Buka di YouTube <ExternalLink size={13} />
+                  </a>
+                </div>
+              </div>
             </div>
+
             <div className="space-y-6">
               <NewsCard news={newsData[1]} />
               <NewsCard news={newsData[2]} />
