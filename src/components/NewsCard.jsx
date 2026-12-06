@@ -8,7 +8,7 @@ export const newsData = [
     title: 'UHO Raih Akreditasi Unggul dari BAN-PT untuk 12 Program Studi',
     excerpt: 'Universitas Halu Oleo berhasil meraih akreditasi Unggul dari Badan Akreditasi Nasional Perguruan Tinggi (BAN-PT) untuk 12 program studi unggulan.',
     date: '18 Oktober 2024',
-    image: 'https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800&q=80',
+    image: '/news/news-1.jpg',
     author: 'Humas UHO',
   },
   {
@@ -17,7 +17,7 @@ export const newsData = [
     title: 'Peneliti UHO Kembangkan Teknologi Pengolahan Rumput Laut Bernilai Tinggi',
     excerpt: 'Tim peneliti dari Fakultas Perikanan dan Ilmu Kelautan UHO berhasil mengembangkan teknologi baru dalam pengolahan rumput laut menjadi produk bernilai ekspor.',
     date: '15 Oktober 2024',
-    image: 'https://images.unsplash.com/photo-1532094349884-543559244aeb?w=800&q=80',
+    image: '/news/news-2.svg',
     author: 'Humas UHO',
   },
   {
@@ -26,7 +26,7 @@ export const newsData = [
     title: 'Mahasiswa UHO Juara 1 Kompetisi Inovasi Teknologi Nasional 2024',
     excerpt: 'Tim mahasiswa UHO dari Fakultas Teknik berhasil menyabet juara pertama dalam Kompetisi Inovasi Teknologi Nasional yang diselenggarakan di Jakarta.',
     date: '12 Oktober 2024',
-    image: 'https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=800&q=80',
+    image: '/news/news-3.svg',
     author: 'Humas UHO',
   },
   {
@@ -35,7 +35,7 @@ export const newsData = [
     title: 'UHO Tanda Tangani MoU dengan Universitas di Jepang untuk Program Beasiswa',
     excerpt: 'Universitas Halu Oleo resmi menjalin kerjasama dengan Universitas Kyushu, Jepang dalam program pertukaran mahasiswa dan beasiswa penelitian bersama.',
     date: '10 Oktober 2024',
-    image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
+    image: '/news/news-4.jpg',
     author: 'Humas UHO',
   },
   {
@@ -44,7 +44,7 @@ export const newsData = [
     title: 'Dies Natalis ke-62 UHO: Komitmen Menuju Universitas Kelas Dunia',
     excerpt: 'Universitas Halu Oleo merayakan Dies Natalis ke-62 dengan serangkaian kegiatan akademik dan budaya yang meriah, mengusung tema transformasi digital.',
     date: '8 Oktober 2024',
-    image: 'https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&q=80',
+    image: '/news/news-5.jpg',
     author: 'Humas UHO',
   },
   {
@@ -53,7 +53,7 @@ export const newsData = [
     title: 'Program Doktor UHO Terima 50 Mahasiswa Baru Semester Ganjil 2024/2025',
     excerpt: 'Program Pascasarjana Universitas Halu Oleo membuka penerimaan mahasiswa baru untuk jenjang Doktor dengan kuota 50 mahasiswa dari berbagai program studi.',
     date: '5 Oktober 2024',
-    image: 'https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=800&q=80',
+    image: '/news/news-6.svg',
     author: 'Humas UHO',
   },
 ]

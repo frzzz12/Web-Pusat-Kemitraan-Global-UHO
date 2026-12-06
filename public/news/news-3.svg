@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <!-- Auditorium stage backdrop -->
+  <rect width="1280" height="800" fill="#0F2460"/>
+  <!-- Architectural light beams (flat geometric planes) -->
+  <polygon points="220,0 440,0 590,620 80,620" fill="#173482"/>
+  <polygon points="840,0 1060,0 1200,620 690,620" fill="#173482"/>
+  <polygon points="500,0 780,0 920,620 360,620" fill="#1E3A8A"/>
+
+  <!-- Stage floor -->
+  <rect x="0" y="610" width="1280" height="190" fill="#09163D"/>
+  <rect x="0" y="610" width="1280" height="8" fill="#FACC15"/>
+
+  <!-- Winner's Podium -->
+  <rect x="340" y="510" width="600" height="100" fill="#FFFFFF"/>
+  <rect x="470" y="450" width="340" height="160" fill="#F8F8F6"/>
+  <rect x="470" y="450" width="340" height="12" fill="#FACC15"/>
+
+  <!-- Championship Trophy (left-center on podium) -->
+  <g transform="translate(500, 198)">
+    <!-- Base -->
+    <rect x="28" y="218" width="104" height="34" rx="4" fill="#0F2460"/>
+    <rect x="42" y="200" width="76" height="18" rx="3" fill="#CA8A04"/>
+    <!-- Stem -->
+    <rect x="68" y="156" width="24" height="44" fill="#FACC15"/>
+    <ellipse cx="80" cy="172" rx="20" ry="7" fill="#EAB308"/>
+    <!-- Handles -->
+    <path d="M36 52 C8 52 8 118 46 126" stroke="#FACC15" stroke-width="11" stroke-linecap="round"/>
+    <path d="M124 52 C152 52 152 118 114 126" stroke="#FACC15" stroke-width="11" stroke-linecap="round"/>
+    <!-- Cup -->
+    <path d="M34 36 L126 36 L112 138 C108 154 96 162 80 162 C64 162 52 154 48 138 Z" fill="#FACC15"/>
+    <rect x="28" y="26" width="104" height="14" rx="5" fill="#FDE047"/>
+    <!-- Center emblem star -->
+    <polygon points="80,64 86,82 105,82 90,93 96,111 80,100 64,111 70,93 55,82 74,82" fill="#0F2460"/>
+  </g>
+
+  <!-- Student Engineering Prototype: Autonomous Marine/Field Rover (right-center on podium) -->
+  <g transform="translate(682, 276)">
+    <!-- Sensor mast & antenna -->
+    <rect x="118" y="28" width="8" height="72" fill="#1D4ED8"/>
+    <circle cx="122" cy="24" r="10" fill="#FACC15"/>
+    <rect x="82" y="54" width="60" height="26" rx="4" fill="#0F2460"/>
+    <circle cx="98" cy="67" r="7" fill="#60A5FA"/>
+    <circle cx="126" cy="67" r="7" fill="#60A5FA"/>
+    <!-- Main chassis -->
+    <rect x="18" y="96" width="150" height="48" rx="8" fill="#1D4ED8"/>
+    <rect x="30" y="106" width="86" height="14" rx="3" fill="#FFFFFF"/>
+    <rect x="128" y="106" width="26" height="14" rx="3" fill="#FACC15"/>
+    <!-- Articulated robot arm -->
+    <path d="M36 96 L10 46 L52 18" stroke="#0F2460" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="10" cy="46" r="9" fill="#FACC15"/>
+    <circle cx="52" cy="18" r="8" fill="#1D4ED8"/>
+    <!-- Wheels -->
+    <circle cx="46" cy="152" r="22" fill="#0F2460"/>
+    <circle cx="46" cy="152" r="9" fill="#FACC15"/>
+    <circle cx="94" cy="152" r="22" fill="#0F2460"/>
+    <circle cx="94" cy="152" r="9" fill="#FACC15"/>
+    <circle cx="142" cy="152" r="22" fill="#0F2460"/>
+    <circle cx="142" cy="152" r="9" fill="#FACC15"/>
+  </g>
+
+  <!-- Crisp geometric celebration ribbons -->
+  <rect x="176" y="112" width="22" height="10" rx="2" transform="rotate(-24 176 112)" fill="#FACC15"/>
+  <rect x="268" y="168" width="18" height="9" rx="2" transform="rotate(32 268 168)" fill="#60A5FA"/>
+  <rect x="1044" y="124" width="22" height="10" rx="2" transform="rotate(28 1044 124)" fill="#FACC15"/>
+  <rect x="972" y="192" width="18" height="9" rx="2" transform="rotate(-35 972 192)" fill="#60A5FA"/>
+  <circle cx="212" cy="236" r="6" fill="#FACC15"/>
+  <circle cx="1084" cy="248" r="6" fill="#FACC15"/>
+  <circle cx="348" cy="116" r="5" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="918" cy="108" r="5" fill="#FFFFFF" opacity="0.65"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" fill="none">
+  <!-- Background & architectural studio wall -->
+  <rect width="1280" height="800" fill="#F0F5F4"/>
+  <!-- Window light framing -->
+  <rect x="72" y="48" width="440" height="512" fill="#FFFFFF"/>
+  <rect x="92" y="68" width="190" height="226" fill="#E0F2FE"/>
+  <rect x="302" y="68" width="190" height="226" fill="#E0F2FE"/>
+  <rect x="92" y="314" width="190" height="226" fill="#BAE6FD"/>
+  <rect x="302" y="314" width="190" height="226" fill="#BAE6FD"/>
+  <!-- Subtle coastal horizon outside window -->
+  <path d="M92 476 C140 462 210 486 282 472 L282 540 L92 540 Z" fill="#0D9488" opacity="0.25"/>
+  <path d="M302 472 C360 458 430 482 492 470 L492 540 L302 540 Z" fill="#0D9488" opacity="0.25"/>
+
+  <!-- Laboratory bench surface -->
+  <rect x="0" y="560" width="1280" height="240" fill="#FFFFFF"/>
+  <rect x="0" y="560" width="1280" height="18" fill="#D5DEDD"/>
+  <rect x="0" y="578" width="1280" height="222" fill="#F8F8F6"/>
+
+  <!-- Tray with fresh red Eucheuma seaweed specimen -->
+  <ellipse cx="360" cy="642" rx="220" ry="38" fill="#E2E8F0"/>
+  <ellipse cx="360" cy="634" rx="212" ry="32" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <ellipse cx="360" cy="634" rx="188" ry="23" fill="#ECFEFF"/>
+  <!-- Branching red seaweed fronds (Eucheuma) -->
+  <path d="M240 634 C255 606 278 592 296 575 M268 608 C258 588 242 578 232 566 M276 595 C295 586 312 588 326 572 M296 575 C312 558 330 554 342 542 M320 636 C332 608 354 590 368 566 M346 604 C370 598 386 588 402 572 M368 566 C362 548 372 532 384 522 M392 634 C412 612 438 600 462 586 M426 608 C436 590 450 582 464 568 M414 614 C402 596 388 590 380 574" stroke="#9F1239" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246 634 C260 610 280 596 298 580 M322 636 C336 610 356 592 370 570 M395 634 C414 615 438 602 460 590" stroke="#E11D48" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Glass specimen jar on bench left -->
+  <rect x="615" y="422" width="110" height="162" rx="12" fill="#E0F2FE" stroke="#0F766E" stroke-width="3"/>
+  <rect x="615" y="468" width="110" height="116" rx="10" fill="#0D9488" opacity="0.22"/>
+  <rect x="625" y="402" width="90" height="22" rx="4" fill="#0F2460"/>
+  <path d="M652 574 C644 540 658 512 648 484 M670 574 C676 538 666 508 682 480 M686 574 C698 548 692 520 702 496" stroke="#0F766E" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Erlenmeyer flask with amber agar/carrageenan extract -->
+  <path d="M786 436 L822 436 L822 478 L866 568 C870 576 864 584 854 584 L754 584 C744 584 738 576 742 568 L786 478 Z" fill="#FFFFFF" stroke="#0F2460" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M766 520 L842 520 L862 566 C864 572 860 578 852 578 L756 578 C748 578 744 572 746 566 Z" fill="#FACC15" opacity="0.68"/>
+  <rect x="780" y="426" width="48" height="12" rx="4" fill="#0F2460"/>
+
+  <!-- Research microscope right -->
+  <g transform="translate(880, 218)">
+    <!-- Base -->
+    <rect x="44" y="344" width="210" height="26" rx="6" fill="#0F2460"/>
+    <rect x="64" y="328" width="170" height="18" rx="4" fill="#1E3A8A"/>
+    <!-- C-arm -->
+    <path d="M188 332 C238 308 258 228 232 146 C218 100 184 74 140 70" stroke="#0F2460" stroke-width="32" stroke-linecap="round"/>
+    <path d="M188 332 C238 308 258 228 232 146 C218 100 184 74 140 70" stroke="#1D4ED8" stroke-width="10" stroke-linecap="round"/>
+    <!-- Stage -->
+    <rect x="48" y="232" width="136" height="16" rx="3" fill="#0F2460"/>
+    <rect x="86" y="224" width="60" height="8" fill="#14B8A6"/>
+    <!-- Optical tube & eyepiece -->
+    <g transform="rotate(-18 130 78)">
+      <rect x="106" y="42" width="38" height="120" rx="6" fill="#0F2460"/>
+      <rect x="111" y="16" width="28" height="30" rx="4" fill="#1E293B"/>
+      <rect x="114" y="162" width="22" height="32" rx="2" fill="#475569"/>
+      <circle cx="125" cy="196" r="6" fill="#FACC15"/>
+    </g>
+    <!-- Focus dial -->
+    <circle cx="222" cy="240" r="24" fill="#FFFFFF" stroke="#0F2460" stroke-width="5"/>
+    <circle cx="222" cy="240" r="10" fill="#FACC15"/>
+  </g>
+
+  <!-- Dried seaweed bio-film / product sample petri dish front right -->
+  <ellipse cx="1096" cy="656" rx="88" ry="22" fill="#E2E8F0"/>
+  <ellipse cx="1096" cy="650" rx="84" ry="18" fill="#FFFFFF" stroke="#0F766E" stroke-width="2.5"/>
+  <ellipse cx="1096" cy="650" rx="64" ry="11" fill="#14B8A6" opacity="0.45"/>
+</svg>
