@@ -400,6 +400,39 @@ svg {
   transform: scale(1.05);
 }
 
+/* ── Partner Logo Marquee (non-stop, transform only) ── */
+@keyframes marqueeLeft {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+@keyframes marqueeRight {
+  from { transform: translateX(-50%); }
+  to   { transform: translateX(0); }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeLeft 70s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track.marquee-reverse {
+  animation-name: marqueeRight;
+  animation-duration: 80s;
+}
+
+.marquee:hover .marquee-track,
+.marquee:focus-within .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Logos must not zoom or shift inside the moving strip */
+.marquee-track img {
+  transition: none;
+}
+
 /* Reduced motion preference */
 @media (prefers-reduced-motion: reduce) {
   * {
@@ -407,5 +440,18 @@ svg {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  /* Marquee keeps every logo but drops the travel: becomes a static wrapped grid */
+  .marquee-track,
+  .marquee-track.marquee-reverse {
+    animation: none !important;
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .marquee-track [aria-hidden='true'] {
+    display: none;
   }
 }

@@ -2,6 +2,75 @@ import { useState, useEffect, useRef } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, ChevronLeft, ChevronRight, Calendar, MapPin, CheckCircle2, ChevronDown, ChevronUp, ExternalLink, BarChart3, X } from 'lucide-react'
 import NewsCard, { newsData } from '../components/NewsCard'
+import { initialInternational, initialNational } from '../data/partnerships'
+
+// ── Partner Logo Marquee ──
+// Every partner that has a logo, internationals and nationals mixed, split over two rows.
+const partnerLogos = [...initialInternational, ...initialNational]
+  .filter((p) => Boolean(p.logo))
+  .map((p) => ({ id: `${p.university ? 'i' : 'n'}-${p.id}`, name: p.university || p.institution, src: p.logo }))
+
+const logoRows = [
+  partnerLogos.filter((_, i) => i % 2 === 0),
+  partnerLogos.filter((_, i) => i % 2 === 1),
+]
+
+function LogoStrip({ logos, reverse = false }) {
+  return (
+    <div className="marquee overflow-hidden">
+      <ul className={`marquee-track ${reverse ? 'marquee-reverse' : ''}`}>
+        {[0, 1].map((copy) =>
+          logos.map((logo) => (
+            <li
+              key={`${copy}-${logo.id}`}
+              aria-hidden={copy === 1 ? 'true' : undefined}
+              className="flex-shrink-0 mr-4"
+            >
+              <div className="w-40 h-24 sm:w-44 sm:h-28 bg-white rounded flex items-center justify-center p-4">
+                <img
+                  src={logo.src}
+                  alt={copy === 0 ? logo.name : ''}
+                  title={logo.name}
+                  loading="lazy"
+                  draggable="false"
+                  className="max-w-full max-h-full w-auto h-auto object-contain"
+                />
+              </div>
+            </li>
+          ))
+        )}
+      </ul>
+    </div>
+  )
+}
+
+function PartnerMarquee() {
+  return (
+    <section className="py-16 sm:py-24 bg-[#F0F0ED] overflow-hidden" aria-labelledby="partner-heading">
+      <div className="container-xl flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div className="max-w-2xl">
+          <h2 id="partner-heading" className="text-2xl sm:text-3xl font-bold text-[#161618]">
+            Mitra Kerjasama Universitas Halu Oleo
+          </h2>
+          <p className="text-sm sm:text-base text-[#161618] mt-3 leading-relaxed">
+            Universitas, lembaga pemerintah, dan industri di dalam maupun luar negeri yang bekerja sama dengan UHO.
+          </p>
+        </div>
+        <Link
+          to="/partnership/international"
+          className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1D4ED8] hover:underline flex-shrink-0"
+        >
+          Lihat semua kemitraan <ArrowRight size={15} />
+        </Link>
+      </div>
+
+      <div className="space-y-4">
+        <LogoStrip logos={logoRows[0]} />
+        <LogoStrip logos={logoRows[1]} reverse />
+      </div>
+    </section>
+  )
+}
 
 
 
@@ -605,6 +674,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* 5. MITRA KERJASAMA: MARQUEE LOGO NONSTOP */}
+      <PartnerMarquee />
     </div>
   )
 }
