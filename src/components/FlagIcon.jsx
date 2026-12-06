@@ -24,21 +24,23 @@ export default function FlagIcon({ code, className = 'w-5 h-3.5' }) {
         </svg>
       )
 
-    case 'ms':
+    case 'pt':
       return (
         <svg viewBox="0 0 24 16" className={baseClass} aria-hidden="true">
-          <rect width="24" height="16" fill="#FFFFFF" />
-          <rect y="0" width="24" height="1.25" fill="#CC0001" />
-          <rect y="2.5" width="24" height="1.25" fill="#CC0001" />
-          <rect y="5" width="24" height="1.25" fill="#CC0001" />
-          <rect y="7.5" width="24" height="1.25" fill="#CC0001" />
-          <rect y="10" width="24" height="1.25" fill="#CC0001" />
-          <rect y="12.5" width="24" height="1.25" fill="#CC0001" />
-          <rect y="15" width="24" height="1" fill="#CC0001" />
-          <rect width="12" height="8.8" fill="#010066" />
-          <circle cx="5.2" cy="4.4" r="2.5" fill="#FFCC00" />
-          <circle cx="6.1" cy="4.4" r="2.1" fill="#010066" />
-          <circle cx="8.2" cy="4.4" r="1.1" fill="#FFCC00" />
+          <rect width="9.6" height="16" x="0" fill="#006600" />
+          <rect width="14.4" height="16" x="9.6" fill="#FF0000" />
+          <circle cx="9.6" cy="8" r="3.2" fill="#FFCC00" />
+          <rect x="8.3" y="6.6" width="2.6" height="2.8" rx="0.6" fill="#FFFFFF" stroke="#003399" strokeWidth="0.6" />
+        </svg>
+      )
+
+    case 'tet':
+      return (
+        <svg viewBox="0 0 24 16" className={baseClass} aria-hidden="true">
+          <rect width="24" height="16" fill="#DC241F" />
+          <polygon points="0,0 12,8 0,16" fill="#FFC726" />
+          <polygon points="0,0 8.5,8 0,16" fill="#0A0A0A" />
+          <polygon points="3.1,5.6 3.7,7.2 5.4,7.2 4.1,8.2 4.6,9.8 3.1,8.9 1.7,9.8 2.2,8.2 0.9,7.2 2.6,7.2" fill="#FFFFFF" transform="rotate(-18 3.1 8)" />
         </svg>
       )
 
